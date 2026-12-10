@@ -3,7 +3,7 @@
 Proyecto del 3er Parcial — Clasificador de objetos de electrónica entrenado en Google Colab con TensorFlow/Keras.
 
 ## Clases y conjunto de datos
-- **Clases (3):** Arduino, Protoboard y Caja de Componentes.
+- **Clases (3):** Arduino, Caja componentes y Protoboard.
 - **Total de fotografías:** 90 imágenes (**30 fotos por clase**), tomadas en distintos ángulos, fondos e iluminación.
 - **División del dataset:** 80 % entrenamiento (72 imágenes) y 20 % validación (18 imágenes), redimensionadas a `224 × 224` píxeles.
 - **Prueba adicional:** 5 fotografías nuevas no incluidas en el entrenamiento.
@@ -11,9 +11,15 @@ Proyecto del 3er Parcial — Clasificador de objetos de electrónica entrenado e
 ## Modelo y resultados
 - **Arquitectura:** MobileNetV2 (aprendizaje por transferencia con pesos de ImageNet y capas base congeladas).
 - **Entrenamiento:** 8 épocas, optimizador Adam y función de pérdida `sparse_categorical_crossentropy`.
+- **Exactitud final en entrenamiento:** **100 %** (alcanzada desde la época 5).
+- **Exactitud final en validación:** **94.4 %** (17 de 18 imágenes clasificadas correctamente).
 
-## Matriz de confusión
+## Matriz de confusión y análisis de errores
 [matriz_confusion.png]
+
+- **Protoboard:** 6/6 aciertos (100 %).
+- **Caja componentes:** 2/2 aciertos (100 %).
+- **Arduino:** 9/10 aciertos (90 %). El único error del modelo fue clasificar **1 imagen de Arduino como Caja componentes**, lo cual puede atribuirse a la similitud visual entre los componentes electrónicos pequeños presentes en la placa y los de la caja, así como a variaciones de ángulo o iluminación.
 
 ## Archivos del repositorio
 - Cuaderno de Google Colab (`.ipynb`) con el código de entrenamiento, evaluación y pruebas.
