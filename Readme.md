@@ -15,7 +15,7 @@ Proyecto del 3er Parcial — Clasificador de objetos de electrónica entrenado e
 - **Exactitud final en validación:** **94.4 %** (17 de 18 imágenes clasificadas correctamente).
 
 ## Matriz de confusión y análisis de errores
-[matriz_confusion.png]
+<img width="698" height="891" alt="image" src="https://github.com/user-attachments/assets/a9caff69-63c9-4a0a-b197-11ec940715ed" />
 
 - **Protoboard:** 6/6 aciertos (100 %).
 - **Caja componentes:** 2/2 aciertos (100 %).
