@@ -21,6 +21,9 @@ Proyecto del 3er Parcial — Clasificador de objetos de electrónica entrenado e
 - **Caja componentes:** 2/2 aciertos (100 %).
 - **Arduino:** 9/10 aciertos (90 %). El único error del modelo fue clasificar **1 imagen de Arduino como Caja componentes**, lo cual puede atribuirse a la similitud visual entre los componentes electrónicos pequeños presentes en la placa y los de la caja, así como a variaciones de ángulo o iluminación.
 
+<img width="416" height="815" alt="image" src="https://github.com/user-attachments/assets/1cfbaf34-8fc7-4385-b485-277e2af5ef9a" />
+
+
 ## Archivos del repositorio
 - Cuaderno de Google Colab (`.ipynb`) con el código de entrenamiento, evaluación y pruebas.
 - 5 fotografías nuevas utilizadas para la prueba final del modelo.
