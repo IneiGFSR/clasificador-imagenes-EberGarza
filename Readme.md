@@ -23,6 +23,8 @@ Proyecto del 3er Parcial — Clasificador de objetos de electrónica entrenado e
 
 <img width="416" height="815" alt="image" src="https://github.com/user-attachments/assets/1cfbaf34-8fc7-4385-b485-277e2af5ef9a" />
 
+<img width="395" height="409" alt="image" src="https://github.com/user-attachments/assets/7be021f0-9fee-4df8-b450-f50a98c79a95" />
+
 
 ## Archivos del repositorio
 - Cuaderno de Google Colab (`.ipynb`) con el código de entrenamiento, evaluación y pruebas.
