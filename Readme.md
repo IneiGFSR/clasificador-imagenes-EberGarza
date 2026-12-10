@@ -31,4 +31,4 @@ Proyecto del 3er Parcial — Clasificador de objetos de electrónica entrenado e
 - 5 fotografías nuevas utilizadas para la prueba final del modelo.
 
 ---
-**Autor:** Eber Omar Garza Fuentes
+**Autor:** Eber Omar Garza Fuentes - 6E - 24110207
